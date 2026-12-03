@@ -31,18 +31,18 @@
       <!-- Tenías rpy="3.14 0 0" en visual -->
       <origin xyz="0 0 0.0" rpy="3.14 0 0" />
       <geometry>
-        <mesh filename="package://sancho_description/meshes/ranger_mini3.stl" />
+        <mesh filename="package://sancho_description/meshes/ranger_mini3_light.stl" />
       </geometry>
       <material name="base_matte_gray">
         <color rgba="0.5 0.5 0.5 1.0" />
       </material>
     </visual>
 
-    <!-- Collision: ahora coincide con el visual -->
+    <!-- Collision: caja = bounding box de ranger_mini3.stl original -->
     <collision>
-      <origin xyz="0 0 0.0" rpy="3.14 0 0" />
+      <origin xyz="0.0138 0.0014 -0.1043" rpy="3.14 0 0" />
       <geometry>
-        <mesh filename="package://sancho_description/meshes/ranger_mini3.stl" />
+        <box size="0.7505 0.5051 0.2491" />
       </geometry>
     </collision>
   </link>
@@ -65,18 +65,18 @@
     <visual>
       <origin xyz="-0.248 -0.113 0.155" rpy="1.57 0 3.14" />
       <geometry>
-        <mesh filename="package://sancho_description/meshes/ranger_mini_v3_wheel_right.dae" />
+        <mesh filename="package://sancho_description/meshes/ranger_mini_v3_wheel_right_light.dae" />
       </geometry>
       <material name="wheel_matte_gray">
         <color rgba="0.3 0.3 0.3 1.0" />
       </material>
     </visual>
 
-    <!-- Collision: unificado con el visual -->
+    <!-- Collision: cilindro r=0.1 l=0.08 centrado en el neumático (eje = Z de la malla) -->
     <collision>
-      <origin xyz="-0.248 -0.113 0.155" rpy="1.57 0 3.14" />
+      <origin xyz="-0.0018 0.0004 -0.1253" rpy="1.57 0 3.14" />
       <geometry>
-        <mesh filename="package://sancho_description/meshes/ranger_mini_v3_wheel_right.dae" />
+        <cylinder radius="0.1" length="0.08" />
       </geometry>
     </collision>
   </link>
@@ -106,18 +106,18 @@
     <visual>
       <origin xyz="-0.248 0.1265 0.191" rpy="-1.57 0.0 3.14" />
       <geometry>
-        <mesh filename="package://sancho_description/meshes/ranger_mini_v3_wheel.dae" />
+        <mesh filename="package://sancho_description/meshes/ranger_mini_v3_wheel_light.dae" />
       </geometry>
       <material name="wheel_matte_gray">
         <color rgba="0.3 0.3 0.3 1.0" />
       </material>
     </visual>
 
-    <!-- Collision: unificado con el visual -->
+    <!-- Collision: cilindro r=0.1 l=0.08 centrado en el neumático (eje = Z de la malla) -->
     <collision>
-      <origin xyz="-0.248 0.1265 0.191" rpy="-1.57 0.0 3.14" />
+      <origin xyz="-0.0022 0.0022 0.1197" rpy="-1.57 0.0 3.14" />
       <geometry>
-        <mesh filename="package://sancho_description/meshes/ranger_mini_v3_wheel.dae" />
+        <cylinder radius="0.1" length="0.08" />
       </geometry>
     </collision>
   </link>
@@ -147,18 +147,18 @@
     <visual>
       <origin xyz="-0.241 -0.11 0.155" rpy="1.57 0 3.14" />
       <geometry>
-        <mesh filename="package://sancho_description/meshes/ranger_mini_v3_wheel_right.dae" />
+        <mesh filename="package://sancho_description/meshes/ranger_mini_v3_wheel_right_light.dae" />
       </geometry>
       <material name="wheel_matte_gray">
         <color rgba="0.3 0.3 0.3 1.0" />
       </material>
     </visual>
 
-    <!-- Collision: unificado con el visual -->
+    <!-- Collision: cilindro r=0.1 l=0.08 centrado en el neumático (eje = Z de la malla) -->
     <collision>
-      <origin xyz="-0.241 -0.11 0.155" rpy="1.57 0 3.14" />
+      <origin xyz="0.0052 0.0034 -0.1253" rpy="1.57 0 3.14" />
       <geometry>
-        <mesh filename="package://sancho_description/meshes/ranger_mini_v3_wheel_right.dae" />
+        <cylinder radius="0.1" length="0.08" />
       </geometry>
     </collision>
   </link>
@@ -188,18 +188,18 @@
     <visual>
       <origin xyz="-0.241 0.13 0.2" rpy="-1.57 0.0 3.14" />
       <geometry>
-        <mesh filename="package://sancho_description/meshes/ranger_mini_v3_wheel.dae" />
+        <mesh filename="package://sancho_description/meshes/ranger_mini_v3_wheel_light.dae" />
       </geometry>
       <material name="wheel_matte_gray">
         <color rgba="0.3 0.3 0.3 1.0" />
       </material>
     </visual>
 
-    <!-- Collision: unificado con el visual -->
+    <!-- Collision: cilindro r=0.1 l=0.08 centrado en el neumático (eje = Z de la malla) -->
     <collision>
-      <origin xyz="-0.241 0.13 0.2" rpy="-1.57 0.0 3.14" />
+      <origin xyz="0.0048 0.0057 0.1287" rpy="-1.57 0.0 3.14" />
       <geometry>
-        <mesh filename="package://sancho_description/meshes/ranger_mini_v3_wheel.dae" />
+        <cylinder radius="0.1" length="0.08" />
       </geometry>
     </collision>
   </link>
